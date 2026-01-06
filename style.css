@@ -1,0 +1,142 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    display: flex;
+    justify-content: center;
+}
+
+#container{
+    width: 50%;
+    margin: 0 auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background: #ffffff;
+}
+
+
+header{
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    background: linear-gradient(135deg, #7c3d3d, #c05a5a);
+    color: #fff;
+    border-radius: 0.5rem;
+}
+
+
+.layout{
+    display: flex;
+    gap: 1.5rem;
+}
+
+
+.sidebar{
+    width: 20%;
+    height: 100vh;
+    padding: 1rem;
+    background: #f0e7e7;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.main-content{
+    flex: 1;
+    padding: 1rem;
+    background: #faf7f7;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+.cards{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 25%;
+    height: 30vh;
+    padding: 1rem;
+    margin-bottom: 2em;
+    background: #fff;
+    border: 2px solid #e0d6d6;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.05);
+}
+.card img{
+    width: 100%;
+    height: auto;
+    border-radius: 0.35rem;
+}
+
+.card .btn{
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    background: #7c3d3d;
+    color: #fff;
+    border: none;
+    border-radius: 0.35rem;
+    cursor: pointer;
+    align-self: flex-start;
+   
+
+
+
+footer{
+    height: 10vh;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #7c3d3d;
+    color: #fff;
+    border-radius: 0.5rem;
+}
+
+/* 8. Responsive Rule */
+@media (max-width: 768px){
+    body{
+        font-size: 14px;
+    }
+    #container{
+        width: 100%;
+        padding: 2.5rem;
+    }
+    .layout{
+        flex-direction: column;
+    }
+    .sidebar{
+        display: none;
+    }
+    .cards{
+        flex-direction: column;
+    }
+    .card{
+        width: 100%;
+        height: auto;
+    }
+    
